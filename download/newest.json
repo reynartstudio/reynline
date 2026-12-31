@@ -1,18 +1,19 @@
 {
- "version": "1.50.0",
+ "version": "1.51.0",
  "points": [
-  "Guides: one short page for each thing Reynline can do, with a moving picture and an example to open. Tap the ? on the home menu",
-  "In an editor, the ? or \"How this works\" in the menu opens the page that fits",
-  "Learn to write code in eight short steps. It is with the lessons"
+  "The gallery has a front page: games picked by us, popular games, new games and makers to meet. Tap the heart on a game you like",
+  "Make a page of your own there, with a banner, a logo, your best game first and links. Draw the pictures in Reynline, or bring them in",
+  "Your games in the gallery have pages too, with pictures, the kind of game and what is in it",
+  "Clearer words across the whole editor"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.50.0.exe",
-  "size": 25245536,
-  "sha256": "e0a9006d7f812c033f97eaf9faf7933465f3398f888100aefc435f0b2d2fa315"
+  "file": "Reynline-Setup-1.51.0.exe",
+  "size": 25287749,
+  "sha256": "39b45bf34501e4d55efecfadaf8d04d2fb760c1f6c5b8951216d7b1caa7c1002"
  },
  "linux": {
-  "file": "Reynline-1.50.0-linux.tar.gz",
-  "size": 25387593,
-  "sha256": "9a7a1d8098697116d5948e75a64922e0f478d7faed64c5bf7ca994a264eb0d0d"
+  "file": "Reynline-1.51.0-linux.tar.gz",
+  "size": 25451572,
+  "sha256": "394dce7a72601902a4b4485e5a438305385708c00e3c20efdc0a293d4adbac63"
  }
 }
