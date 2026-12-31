@@ -1,19 +1,17 @@
 {
- "version": "1.51.0",
+ "version": "1.52.0",
  "points": [
-  "The gallery has a front page: games picked by us, popular games, new games and makers to meet. Tap the heart on a game you like",
-  "Make a page of your own there, with a banner, a logo, your best game first and links. Draw the pictures in Reynline, or bring them in",
-  "Your games in the gallery have pages too, with pictures, the kind of game and what is in it",
-  "Clearer words across the whole editor"
+  "A free art and sound library: hundreds of pictures, sounds, songs and effects from our own games, for any game you make",
+  "Search it, listen, and add what you like. It is the first line when you make a new sprite, sound, song or effect"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.51.0.exe",
-  "size": 25287749,
-  "sha256": "39b45bf34501e4d55efecfadaf8d04d2fb760c1f6c5b8951216d7b1caa7c1002"
+  "file": "Reynline-Setup-1.52.0.exe",
+  "size": 25311117,
+  "sha256": "a87d0ec82212051f9f1308d4edcce1cc83bef1b2c40cb85361b58040fb22c8f4"
  },
  "linux": {
-  "file": "Reynline-1.51.0-linux.tar.gz",
-  "size": 25451572,
-  "sha256": "394dce7a72601902a4b4485e5a438305385708c00e3c20efdc0a293d4adbac63"
+  "file": "Reynline-1.52.0-linux.tar.gz",
+  "size": 25485630,
+  "sha256": "680c06bcc8c08b5ac8c01e4beb0b342d28387ca18b2027b70c390df0698731e7"
  }
 }
