@@ -1,18 +1,18 @@
 {
- "version": "1.59.0",
+ "version": "1.60.0",
  "points": [
-  "A model editor: build things in 3D from boxes, balls, cones and more. Pull, cut and paint them with your finger. Open \"Sprites\" and tap \"Models\"",
-  "Start from your own sprite made thick, from cubes, or from 16 ready models such as a car, a house and a gnome",
-  "Make a sprite out of a model, also one that turns round"
+  "Objects made of parts: a tank with a gun, a boss with arms, a car with wheels. Open an object and tap \"Parts\"",
+  "Every part keeps its own circuit, and can come off, stay behind, or speak for the whole",
+  "New chips to pick something up, carry it and let it go"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.59.0.exe",
-  "size": 26392253,
-  "sha256": "cd92cd44145b8bdfdf227142bdc5d63de2f3bb4d97241b61caff13f6c6d651b3"
+  "file": "Reynline-Setup-1.60.0.exe",
+  "size": 26411841,
+  "sha256": "3c0a18e9f504c040ff8db6145bf4f456dbd281132c4c80e7e4e15dfc4a4092e1"
  },
  "linux": {
-  "file": "Reynline-1.59.0-linux.tar.gz",
-  "size": 29754092,
-  "sha256": "c03ed87c7907cd841b4024cecc38418c85b9c236afcc1c9286bedc8593ea583c"
+  "file": "Reynline-1.60.0-linux.tar.gz",
+  "size": 29784869,
+  "sha256": "aaaaccd79188cd4764fe782f93237dddde4905c83eecb2bd0ccb080348f2feaa"
  }
 }
