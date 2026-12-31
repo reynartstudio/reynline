@@ -1,19 +1,18 @@
 {
- "version": "1.49.0",
+ "version": "1.50.0",
  "points": [
-  "Your own chips are written in a real, simple coding language now. Buttons offer what fits next, and every line is explained",
-  "Try runs your code one line at a time, beside the game, and shows every value. Chips you wrote before turn into code by themselves",
-  "Your own chips are easy to delete, and you can describe them, share them in the gallery and add chips by others",
-  "The gallery is for demos and personal projects. Everyone can share 2 games there, and Pro makes that 10"
+  "Guides: one short page for each thing Reynline can do, with a moving picture and an example to open. Tap the ? on the home menu",
+  "In an editor, the ? or \"How this works\" in the menu opens the page that fits",
+  "Learn to write code in eight short steps. It is with the lessons"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.49.0.exe",
-  "size": 25201689,
-  "sha256": "cf6825647254a346e0d951986bc182398568425c9bdfaea462851d81a48428fc"
+  "file": "Reynline-Setup-1.50.0.exe",
+  "size": 25245536,
+  "sha256": "e0a9006d7f812c033f97eaf9faf7933465f3398f888100aefc435f0b2d2fa315"
  },
  "linux": {
-  "file": "Reynline-1.49.0-linux.tar.gz",
-  "size": 25322230,
-  "sha256": "4022625e084bdece9cd43961f73fcccf368129fcda66783ca2931f8dc2f9c61f"
+  "file": "Reynline-1.50.0-linux.tar.gz",
+  "size": 25387593,
+  "sha256": "9a7a1d8098697116d5948e75a64922e0f478d7faed64c5bf7ca994a264eb0d0d"
  }
 }
