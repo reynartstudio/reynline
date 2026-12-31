@@ -1,18 +1,19 @@
 {
- "version": "1.60.0",
+ "version": "1.61.0",
  "points": [
-  "Objects made of parts: a tank with a gun, a boss with arms, a car with wheels. Open an object and tap \"Parts\"",
-  "Every part keeps its own circuit, and can come off, stay behind, or speak for the whole",
-  "New chips to pick something up, carry it and let it go"
+  "Your phone and your PC work together: tap \"Other devices\" on the home page. Games stay the same on both while they share a Wi-Fi",
+  "Play a game on the phone while you make it on the PC. Each change shows there at once",
+  "Your own videos in a game: open its menu, then \"Story\" and \"Videos\"",
+  "A game can ask a web address for something, such as the weather or a message of the day"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.60.0.exe",
-  "size": 26411841,
-  "sha256": "3c0a18e9f504c040ff8db6145bf4f456dbd281132c4c80e7e4e15dfc4a4092e1"
+  "file": "Reynline-Setup-1.61.0.exe",
+  "size": 26529103,
+  "sha256": "1a72d35429128965887cb9541243f237c8859a58a24fbed1f35b0dd2c29caedc"
  },
  "linux": {
-  "file": "Reynline-1.60.0-linux.tar.gz",
-  "size": 29784869,
-  "sha256": "aaaaccd79188cd4764fe782f93237dddde4905c83eecb2bd0ccb080348f2feaa"
+  "file": "Reynline-1.61.0-linux.tar.gz",
+  "size": 29947349,
+  "sha256": "4c72efae0530474f0d6c956b26dce6bd50eabde0084629b2a92e823255b143b2"
  }
 }
