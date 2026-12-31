@@ -1,0 +1,17 @@
+{
+ "version": "1.47.0",
+ "points": [
+  "On Windows and Linux, Reynline finds new versions by itself and asks whether to update",
+  "Look and tools has a choice: ask, download by itself and use it at the next start, or never"
+ ],
+ "windows": {
+  "file": "Reynline-Setup-1.47.0.exe",
+  "size": 24874180,
+  "sha256": "19aab3d1522f48a501d19df65cd144f180a0fc48d16c2c0ddd7cbd691b6da074"
+ },
+ "linux": {
+  "file": "Reynline-1.47.0-linux.tar.gz",
+  "size": 24883962,
+  "sha256": "28f92f8963c014f1512a38197f2a113da66a8d6b79fda3e7a0eb0e1ab74fa9be"
+ }
+}
