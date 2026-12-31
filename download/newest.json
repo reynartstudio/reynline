@@ -1,17 +1,18 @@
 {
- "version": "1.52.0",
+ "version": "1.53.0",
  "points": [
-  "A free art and sound library: hundreds of pictures, sounds, songs and effects from our own games, for any game you make",
-  "Search it, listen, and add what you like. It is the first line when you make a new sprite, sound, song or effect"
+  "A new game to start from: Curtain Keep, a card game in a paper theatre. Collect cards and bring down the other castle",
+  "Play it with two people on one device, or against four opponents from easy to champion",
+  "Its rules are one chip in our own code, with the list of cards at the top, so you can change cards or add your own"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.52.0.exe",
-  "size": 25311117,
-  "sha256": "a87d0ec82212051f9f1308d4edcce1cc83bef1b2c40cb85361b58040fb22c8f4"
+  "file": "Reynline-Setup-1.53.0.exe",
+  "size": 25742908,
+  "sha256": "9d9f953b3b6f28bf6899e523121c9d0f726f6778753eeaaf14e57e045ea4cc95"
  },
  "linux": {
-  "file": "Reynline-1.52.0-linux.tar.gz",
-  "size": 25485630,
-  "sha256": "680c06bcc8c08b5ac8c01e4beb0b342d28387ca18b2027b70c390df0698731e7"
+  "file": "Reynline-1.53.0-linux.tar.gz",
+  "size": 25932459,
+  "sha256": "13251ec8305f72041854ab1d5ec2cd8371ce1d2b528823ff5610d65881f37e72"
  }
 }
