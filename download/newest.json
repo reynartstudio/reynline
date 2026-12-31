@@ -1,19 +1,19 @@
 {
- "version": "1.61.0",
+ "version": "1.62.0",
  "points": [
-  "Your phone and your PC work together: tap \"Other devices\" on the home page. Games stay the same on both while they share a Wi-Fi",
-  "Play a game on the phone while you make it on the PC. Each change shows there at once",
-  "Your own videos in a game: open its menu, then \"Story\" and \"Videos\"",
-  "A game can ask a web address for something, such as the weather or a message of the day"
+  "Rooms in 3D: walk over hills, jump on things and look around. Open a room, tap its name and choose \"Make it a 3D room\"",
+  "Place models and shape hills with your finger",
+  "Four cameras: from behind, through the eyes of the player, from above and from one place",
+  "A small game to begin with: \"Crystal Garden\""
  ],
  "windows": {
-  "file": "Reynline-Setup-1.61.0.exe",
-  "size": 26529103,
-  "sha256": "1a72d35429128965887cb9541243f237c8859a58a24fbed1f35b0dd2c29caedc"
+  "file": "Reynline-Setup-1.62.0.exe",
+  "size": 26615109,
+  "sha256": "c20162b60b99067968d4a7f38537eb12db7f88754b46c15195d14d92918388f2"
  },
  "linux": {
-  "file": "Reynline-1.61.0-linux.tar.gz",
-  "size": 29947349,
-  "sha256": "4c72efae0530474f0d6c956b26dce6bd50eabde0084629b2a92e823255b143b2"
+  "file": "Reynline-1.62.0-linux.tar.gz",
+  "size": 30060271,
+  "sha256": "129d096c0036cc8b45e24055d06c3decfe737d94daaa560b164b09df04e9c91f"
  }
 }
