@@ -1,17 +1,20 @@
 {
- "version": "1.56.0",
+ "version": "1.57.0",
  "points": [
-  "Ground that joins: paint grass, walls, water or paths into a room, and the edges and corners draw themselves. Look under \"New sprite\"",
-  "Achievements for your players, with a list, steps and secret ones. Look in the menu of your game"
+  "\"Story\" in the menu of your game: conversations with answers, a bag for things, quests, and cutscenes on a time line",
+  "Physics: things that fall, roll and stack, slopes, and ropes to hang them on. Look for \"Falls and tumbles\" on an object",
+  "Bones: draw one picture and bend it into a walk or a jump, under \"Quick animation\"",
+  "Play numbers show how often your game is played and where players stop. Look in \"Online\"",
+  "More room on tablets, and a pen draws wider when you press harder"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.56.0.exe",
-  "size": 25871753,
-  "sha256": "b632f5982b4248b287d7972ea6170320fd909f03db6eca52af589c6793aad239"
+  "file": "Reynline-Setup-1.57.0.exe",
+  "size": 26071290,
+  "sha256": "d534970c6e6eaca6b2aef72dbd7aa79fff561f491bc286bcacd17dcbf22deb58"
  },
  "linux": {
-  "file": "Reynline-1.56.0-linux.tar.gz",
-  "size": 28916724,
-  "sha256": "819048bc6010507f19c3dd12786d0dde1b9ce6f1de8b939dc556aae84063f14a"
+  "file": "Reynline-1.57.0-linux.tar.gz",
+  "size": 29196320,
+  "sha256": "4f97f0158c90635dd23eb0e1416aa7faead65781b4f73b3e37e70208f22d0ea3"
  }
 }
