@@ -1,17 +1,19 @@
 {
- "version": "1.48.0",
+ "version": "1.49.0",
  "points": [
-  "New chips for finished Android games: show an ad, watch an ad for a reward, a strip of ads, and things to buy",
-  "Set them up under Ads and shop in the menu of a game. In tests they are only pretend"
+  "Your own chips are written in a real, simple coding language now. Buttons offer what fits next, and every line is explained",
+  "Try runs your code one line at a time, beside the game, and shows every value. Chips you wrote before turn into code by themselves",
+  "Your own chips are easy to delete, and you can describe them, share them in the gallery and add chips by others",
+  "The gallery is for demos and personal projects. Everyone can share 2 games there, and Pro makes that 10"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.48.0.exe",
-  "size": 25011484,
-  "sha256": "018dc4281b63deb09a759ff8c09693b023358a0ad1290bfecca0e7f7ec854d3d"
+  "file": "Reynline-Setup-1.49.0.exe",
+  "size": 25201689,
+  "sha256": "cf6825647254a346e0d951986bc182398568425c9bdfaea462851d81a48428fc"
  },
  "linux": {
-  "file": "Reynline-1.48.0-linux.tar.gz",
-  "size": 25071172,
-  "sha256": "7f65fdd7ac713ba8e73f913226845c48df9c1f2a3f808e4b3f7d55f566336ac2"
+  "file": "Reynline-1.49.0-linux.tar.gz",
+  "size": 25322230,
+  "sha256": "4022625e084bdece9cd43961f73fcccf368129fcda66783ca2931f8dc2f9c61f"
  }
 }
