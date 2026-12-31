@@ -1,18 +1,17 @@
 {
- "version": "1.54.0",
+ "version": "1.55.0",
  "points": [
-  "Play together on the same Wi-Fi: 2 to 8 players, each on their own phone or computer. Try it in Curtain Keep",
-  "New chips to make your own game for several players. The guide \"Play together\" shows how",
-  "\"Join a game\" on the home page plays along in a game that somebody tries in Reynline"
+  "A server for your game: players find each other from anywhere. Your Windows or Linux PC can be one. Look for \"Server\" in the menu of your game",
+  "New guides: how to play over the internet, and how to run a server"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.54.0.exe",
-  "size": 25832867,
-  "sha256": "3f70f431c9f5e12da6ec595f7788158dcd6932d8e78c9d2bc5477bea04d3ae63"
+  "file": "Reynline-Setup-1.55.0.exe",
+  "size": 25843915,
+  "sha256": "c64896b7f28c347db97b280a0b3b04ed5179706052310d9dc2135cbb334d2482"
  },
  "linux": {
-  "file": "Reynline-1.54.0-linux.tar.gz",
-  "size": 26052150,
-  "sha256": "6d26f4a70c28ae8cfe51d1b9b6e6a387b2b7273d75b4e044af60b7a40ab0c25a"
+  "file": "Reynline-1.55.0-linux.tar.gz",
+  "size": 28882432,
+  "sha256": "66728912393e072fc39a6eedfc0d1b1f94539e767dbf28b073e2ee07d50070cd"
  }
 }
