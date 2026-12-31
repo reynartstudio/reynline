@@ -1,19 +1,18 @@
 {
- "version": "1.58.0",
+ "version": "1.59.0",
  "points": [
-  "Your own sounds, songs and letters from files. Look for \"From a file\" where you make a new one",
-  "Twelve looks for the whole screen, such as an old TV, a dream or a comic. Look in the backgrounds and light of a room",
-  "Take objects, rooms, sprites and music from one of your games into another. What they need comes along",
-  "Steer by tilting the phone, and let players write something, such as a name or a password"
+  "A model editor: build things in 3D from boxes, balls, cones and more. Pull, cut and paint them with your finger. Open \"Sprites\" and tap \"Models\"",
+  "Start from your own sprite made thick, from cubes, or from 16 ready models such as a car, a house and a gnome",
+  "Make a sprite out of a model, also one that turns round"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.58.0.exe",
-  "size": 26296442,
-  "sha256": "37765369c25c55c3d6cfd2bec41472be4d8382f94899b0b031e0d44d38d31a73"
+  "file": "Reynline-Setup-1.59.0.exe",
+  "size": 26392253,
+  "sha256": "cd92cd44145b8bdfdf227142bdc5d63de2f3bb4d97241b61caff13f6c6d651b3"
  },
  "linux": {
-  "file": "Reynline-1.58.0-linux.tar.gz",
-  "size": 29622243,
-  "sha256": "3bcbc1c7b5778da827dfdd6eef98473c6974027c0835bb9e112eb6e2f0d18cc3"
+  "file": "Reynline-1.59.0-linux.tar.gz",
+  "size": 29754092,
+  "sha256": "c03ed87c7907cd841b4024cecc38418c85b9c236afcc1c9286bedc8593ea583c"
  }
 }
