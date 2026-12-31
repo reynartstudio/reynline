@@ -1,17 +1,17 @@
 {
- "version": "1.55.0",
+ "version": "1.56.0",
  "points": [
-  "A server for your game: players find each other from anywhere. Your Windows or Linux PC can be one. Look for \"Server\" in the menu of your game",
-  "New guides: how to play over the internet, and how to run a server"
+  "Ground that joins: paint grass, walls, water or paths into a room, and the edges and corners draw themselves. Look under \"New sprite\"",
+  "Achievements for your players, with a list, steps and secret ones. Look in the menu of your game"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.55.0.exe",
-  "size": 25843915,
-  "sha256": "c64896b7f28c347db97b280a0b3b04ed5179706052310d9dc2135cbb334d2482"
+  "file": "Reynline-Setup-1.56.0.exe",
+  "size": 25871753,
+  "sha256": "b632f5982b4248b287d7972ea6170320fd909f03db6eca52af589c6793aad239"
  },
  "linux": {
-  "file": "Reynline-1.55.0-linux.tar.gz",
-  "size": 28882432,
-  "sha256": "66728912393e072fc39a6eedfc0d1b1f94539e767dbf28b073e2ee07d50070cd"
+  "file": "Reynline-1.56.0-linux.tar.gz",
+  "size": 28916724,
+  "sha256": "819048bc6010507f19c3dd12786d0dde1b9ce6f1de8b939dc556aae84063f14a"
  }
 }
