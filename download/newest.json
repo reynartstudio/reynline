@@ -1,19 +1,17 @@
 {
- "version": "1.66.0",
+ "version": "1.67.0",
  "points": [
-  "Take in 3D models from other programs: \"New model\", then \"From a file\". Reynline reads GLB files and makes them light enough for a phone",
-  "36 more ready models, from a pig and a palm tree to a steam engine, and all models of the 3D games. They are sorted now",
-  "Sounds that get quieter further away, in 2D and in 3D. Look for \"How loud\" in the chip \"Play a sound\"",
-  "New guides: 3D models from other programs, and 3D games that run smoothly"
+  "Play together in 3D rooms over Wi-Fi: every player has a camera of their own, and turns it with their own finger",
+  "Models made of cubes can walk, wave and jump too, also those made from a sprite. Tap the running figure and swipe over the arms and legs, or let Reynline find them"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.66.0.exe",
-  "size": 26885225,
-  "sha256": "ee50cd98966cfadd404687842a95d363bc6feea12a07863fca6a2cc6ec5ca646"
+  "file": "Reynline-Setup-1.67.0.exe",
+  "size": 26900109,
+  "sha256": "176c64584428c20ba38537f1668171e1ad0710b16c903d034dff5f4d6e95a323"
  },
  "linux": {
-  "file": "Reynline-1.66.0-linux.tar.gz",
-  "size": 30382719,
-  "sha256": "e9ff174fa20596201768267512d5704adf5f814941530e8921933cf905ed5130"
+  "file": "Reynline-1.67.0-linux.tar.gz",
+  "size": 30398357,
+  "sha256": "55321306c56f0700811deaf96f810fa572bc60129b2e40d4b880997314aadbce"
  }
 }
