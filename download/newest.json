@@ -1,19 +1,18 @@
 {
- "version": "1.72.0",
+ "version": "1.73.0",
  "points": [
-  "New in the library, and free: \"Everyday things\" with coins, gems, swords, potions, treasure chests, food, dice, flags and round buttons for menus",
-  "Eight new sounds and four new effects, such as dice and a fountain of coins",
-  "The library shows where everything comes from, and what you may do with it",
-  "Online saves now bring achievements along to other devices"
+  "Games from the gallery now play in Reynline. They wait under \"Games to play\" on the home page, and work without the internet",
+  "On an Android phone, \"Open in Reynline\" on a gallery page brings the game here with one tap. On a PC, drop its file on Reynline",
+  "The page for browsers is for your own website"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.72.0.exe",
-  "size": 28086388,
-  "sha256": "b805c81322b9e3f8a8807b9018be8dc9d0ee95262aec6f22aa4464c89399c800"
+  "file": "Reynline-Setup-1.73.0.exe",
+  "size": 28091869,
+  "sha256": "29799fe3efe5412322da1a15f1d91dea3cb26331fd82809090420235b19a2d43"
  },
  "linux": {
-  "file": "Reynline-1.72.0-linux.tar.gz",
-  "size": 31742601,
-  "sha256": "1ce062c93e2e787fd5aeee6001cecc41822b564fb676b9c66393045fe1069a27"
+  "file": "Reynline-1.73.0-linux.tar.gz",
+  "size": 31754601,
+  "sha256": "ef87c961c0429d16044ffb0336b689df9c385d297dc19c5556667495cee561bb"
  }
 }
