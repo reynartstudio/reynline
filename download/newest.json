@@ -1,17 +1,19 @@
 {
- "version": "1.65.0",
+ "version": "1.66.0",
  "points": [
-  "A kart race in 3D to start from: \"Top Tier\". Everyone has a cake on board. Drop a tier to go faster and to trip a rival, but keep one for the finish",
-  "Karts and cars in your own 3D rooms: the camera now stays behind them in bends"
+  "Take in 3D models from other programs: \"New model\", then \"From a file\". Reynline reads GLB files and makes them light enough for a phone",
+  "36 more ready models, from a pig and a palm tree to a steam engine, and all models of the 3D games. They are sorted now",
+  "Sounds that get quieter further away, in 2D and in 3D. Look for \"How loud\" in the chip \"Play a sound\"",
+  "New guides: 3D models from other programs, and 3D games that run smoothly"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.65.0.exe",
-  "size": 26835198,
-  "sha256": "716d14d8a271b07a50fcac9f7fb6e7356e7142299aa5d1126b5d4e4dba38c77e"
+  "file": "Reynline-Setup-1.66.0.exe",
+  "size": 26885225,
+  "sha256": "ee50cd98966cfadd404687842a95d363bc6feea12a07863fca6a2cc6ec5ca646"
  },
  "linux": {
-  "file": "Reynline-1.65.0-linux.tar.gz",
-  "size": 30310281,
-  "sha256": "2ee31dd1b55ce3ee8950b1fdf121cec3bad0c10cdcf021b5d5f633b6801b395c"
+  "file": "Reynline-1.66.0-linux.tar.gz",
+  "size": 30382719,
+  "sha256": "e9ff174fa20596201768267512d5704adf5f814941530e8921933cf905ed5130"
  }
 }
