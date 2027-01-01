@@ -1,17 +1,18 @@
 {
- "version": "1.67.0",
+ "version": "1.68.0",
  "points": [
-  "Play together in 3D rooms over Wi-Fi: every player has a camera of their own, and turns it with their own finger",
-  "Models made of cubes can walk, wave and jump too, also those made from a sprite. Tap the running figure and swipe over the arms and legs, or let Reynline find them"
+  "Long chips of your own open at once and no longer stutter while you write. \"Go to a part\" takes you to any function in them",
+  "Quick animation for sprites made of shapes: shield, fire, hop, spin and all the others. The result is made of shapes too",
+  "Bones for sprites made of shapes: tap \"Walk\" and a figure walks"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.67.0.exe",
-  "size": 26900109,
-  "sha256": "176c64584428c20ba38537f1668171e1ad0710b16c903d034dff5f4d6e95a323"
+  "file": "Reynline-Setup-1.68.0.exe",
+  "size": 26973205,
+  "sha256": "9405323c27f65f2b562068308c231c4ae83fbd54afe27b01234c028bdc7fb174"
  },
  "linux": {
-  "file": "Reynline-1.67.0-linux.tar.gz",
-  "size": 30398357,
-  "sha256": "55321306c56f0700811deaf96f810fa572bc60129b2e40d4b880997314aadbce"
+  "file": "Reynline-1.68.0-linux.tar.gz",
+  "size": 30498050,
+  "sha256": "d472a3d847c08f8440c23c1305b5193f5c98b5156a8bbf3421e0bf1c7afabf28"
  }
 }
