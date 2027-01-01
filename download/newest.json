@@ -1,20 +1,18 @@
 {
- "version": "1.69.0",
+ "version": "1.70.0",
  "points": [
-  "Faster on phones: opening and saving games, undo, boards, dark rooms",
-  "\"How this game works\" walks through the chips of finished games, and \"Check the game\" finds and fixes mistakes",
-  "In 3D, things stay hidden behind what is in front of them",
-  "A search, a Play button on every page, and \"Pick\" for several things at once",
-  "On a PC: keys (F1 shows them), right-click, files dragged in, and High and Ultra graphics in 3D"
+  "Three extra packs in the library, each with pictures, sounds, songs and effects that fit together: Night Market, Moon Base and Old Mine",
+  "The page \"Reynline Pro\" shows what Pro will give. Until it is for sale, all of it is free to try",
+  "A switch there shows Reynline without Pro. Finished games then begin with \"Made with Reynline\" for two seconds"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.69.0.exe",
-  "size": 27345369,
-  "sha256": "442632b681036b784a8305a2646452fa9d38763b495080817ae6d53e959b32bd"
+  "file": "Reynline-Setup-1.70.0.exe",
+  "size": 27719331,
+  "sha256": "a1a64fe7f04ff5e06d0d78efc6065732d1448167e161bce84cd84cbc3b92659b"
  },
  "linux": {
-  "file": "Reynline-1.69.0-linux.tar.gz",
-  "size": 30966557,
-  "sha256": "fa25bac89e58e0f5c54a1259212bac268b41beb95df78c69197f222430121720"
+  "file": "Reynline-1.70.0-linux.tar.gz",
+  "size": 31348073,
+  "sha256": "97ae4c06a754882717c8a7ccb32f02c746ed884ec3860376687a4e0415ba39d4"
  }
 }
