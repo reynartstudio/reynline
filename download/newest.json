@@ -1,19 +1,19 @@
 {
- "version": "1.63.0",
+ "version": "1.64.0",
  "points": [
-  "Models that walk, run and jump. Open a model, tap the running figure and choose its legs, arms and head",
-  "They move by themselves in a game. The chip \"Make a movement\" lets them wave, dance, hit or sit down",
-  "New ready models: a girl, a robot, a wizard, a cat, a horse and a bird",
-  "For games without 3D: make a sprite that walks out of a model"
+  "A whole game in 3D to start from: \"Star Shepherd\". Stars have fallen from the sky, and you lead them home before the sun comes up",
+  "Learn it step by step: a new lesson builds your first world in 3D",
+  "Models that shine glow in a 3D room and light up the ground. Open an object and turn on \"Shines in the dark\"",
+  "The camera behind the player now looks over hills"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.63.0.exe",
-  "size": 26642143,
-  "sha256": "4d2558af48e88085db1c6ee9d924875a76553b5f01c94f3c9726b69013830a06"
+  "file": "Reynline-Setup-1.64.0.exe",
+  "size": 26739050,
+  "sha256": "102696c3e6d114f070fe41f6f8a10b056ee0f03de08045406b6a8cb5a313a0d1"
  },
  "linux": {
-  "file": "Reynline-1.63.0-linux.tar.gz",
-  "size": 30092697,
-  "sha256": "7207210cabb0c312ae2fc35a61ab753f79f5153d051a93fd7e876c8a63f8389c"
+  "file": "Reynline-1.64.0-linux.tar.gz",
+  "size": 30195924,
+  "sha256": "5fd4b1bd177f295f20a3680fc914219bda79df49ea3d1f8b70b7b9fefbe4e2e7"
  }
 }
