@@ -1,19 +1,19 @@
 {
- "version": "1.62.0",
+ "version": "1.63.0",
  "points": [
-  "Rooms in 3D: walk over hills, jump on things and look around. Open a room, tap its name and choose \"Make it a 3D room\"",
-  "Place models and shape hills with your finger",
-  "Four cameras: from behind, through the eyes of the player, from above and from one place",
-  "A small game to begin with: \"Crystal Garden\""
+  "Models that walk, run and jump. Open a model, tap the running figure and choose its legs, arms and head",
+  "They move by themselves in a game. The chip \"Make a movement\" lets them wave, dance, hit or sit down",
+  "New ready models: a girl, a robot, a wizard, a cat, a horse and a bird",
+  "For games without 3D: make a sprite that walks out of a model"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.62.0.exe",
-  "size": 26615109,
-  "sha256": "c20162b60b99067968d4a7f38537eb12db7f88754b46c15195d14d92918388f2"
+  "file": "Reynline-Setup-1.63.0.exe",
+  "size": 26642143,
+  "sha256": "4d2558af48e88085db1c6ee9d924875a76553b5f01c94f3c9726b69013830a06"
  },
  "linux": {
-  "file": "Reynline-1.62.0-linux.tar.gz",
-  "size": 30060271,
-  "sha256": "129d096c0036cc8b45e24055d06c3decfe737d94daaa560b164b09df04e9c91f"
+  "file": "Reynline-1.63.0-linux.tar.gz",
+  "size": 30092697,
+  "sha256": "7207210cabb0c312ae2fc35a61ab753f79f5153d051a93fd7e876c8a63f8389c"
  }
 }
