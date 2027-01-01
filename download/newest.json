@@ -1,18 +1,20 @@
 {
- "version": "1.73.0",
+ "version": "1.74.0",
  "points": [
-  "Games from the gallery now play in Reynline. They wait under \"Games to play\" on the home page, and work without the internet",
-  "On an Android phone, \"Open in Reynline\" on a gallery page brings the game here with one tap. On a PC, drop its file on Reynline",
-  "The page for browsers is for your own website"
+  "For testers: the orange button at the side of every page reports a bug or an idea. You see what is sent before it goes",
+  "\"Test this device\" plays every finished game and shows what was slow or broken. A list of things to try is beside it, under \"For testers\" on the home page",
+  "Games take less space in the gallery. A game that is very big shows what in it takes the most",
+  "On a PC: the gallery, and signing in",
+  "Quick start games no longer open with warnings"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.73.0.exe",
-  "size": 28091869,
-  "sha256": "29799fe3efe5412322da1a15f1d91dea3cb26331fd82809090420235b19a2d43"
+  "file": "Reynline-Setup-1.74.0.exe",
+  "size": 28475106,
+  "sha256": "60ecb5539c79bb1fa5fabf9f70668db9bb869bfbb78a9ab41ea4dd26a05f03a3"
  },
  "linux": {
-  "file": "Reynline-1.73.0-linux.tar.gz",
-  "size": 31754601,
-  "sha256": "ef87c961c0429d16044ffb0336b689df9c385d297dc19c5556667495cee561bb"
+  "file": "Reynline-1.74.0-linux.tar.gz",
+  "size": 32269672,
+  "sha256": "8b4f30ed1d3ecc46cea2bd6997ed33765b8aceaaed59b19b85ed0ae909feaf17"
  }
 }
