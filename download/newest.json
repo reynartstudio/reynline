@@ -1,18 +1,18 @@
 {
- "version": "1.70.0",
+ "version": "1.71.0",
  "points": [
-  "Three extra packs in the library, each with pictures, sounds, songs and effects that fit together: Night Market, Moon Base and Old Mine",
-  "The page \"Reynline Pro\" shows what Pro will give. Until it is for sale, all of it is free to try",
-  "A switch there shows Reynline without Pro. Finished games then begin with \"Made with Reynline\" for two seconds"
+  "The mark \"Pro\" shows what will come with Reynline Pro: games in 3D, games for Windows, Linux, browsers and Google Play, ads and shop, online scores, and phone and PC in step",
+  "Everybody keeps all of 2D, as many games as they like, saving, back-ups and Android apps",
+  "Until Pro is for sale, everything stays open to everybody"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.70.0.exe",
-  "size": 27719331,
-  "sha256": "a1a64fe7f04ff5e06d0d78efc6065732d1448167e161bce84cd84cbc3b92659b"
+  "file": "Reynline-Setup-1.71.0.exe",
+  "size": 27720007,
+  "sha256": "6a43c43523215d68ced5b3c01f29d238f612432d824c48390d5c0554834be883"
  },
  "linux": {
-  "file": "Reynline-1.70.0-linux.tar.gz",
-  "size": 31348073,
-  "sha256": "97ae4c06a754882717c8a7ccb32f02c746ed884ec3860376687a4e0415ba39d4"
+  "file": "Reynline-1.71.0-linux.tar.gz",
+  "size": 31342498,
+  "sha256": "0227d98c87f2835c4b17cb25b76cb7072c3d7f706fc8c683dd0cfd06ec634820"
  }
 }
