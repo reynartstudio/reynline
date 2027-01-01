@@ -1,19 +1,17 @@
 {
- "version": "1.64.0",
+ "version": "1.65.0",
  "points": [
-  "A whole game in 3D to start from: \"Star Shepherd\". Stars have fallen from the sky, and you lead them home before the sun comes up",
-  "Learn it step by step: a new lesson builds your first world in 3D",
-  "Models that shine glow in a 3D room and light up the ground. Open an object and turn on \"Shines in the dark\"",
-  "The camera behind the player now looks over hills"
+  "A kart race in 3D to start from: \"Top Tier\". Everyone has a cake on board. Drop a tier to go faster and to trip a rival, but keep one for the finish",
+  "Karts and cars in your own 3D rooms: the camera now stays behind them in bends"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.64.0.exe",
-  "size": 26739050,
-  "sha256": "102696c3e6d114f070fe41f6f8a10b056ee0f03de08045406b6a8cb5a313a0d1"
+  "file": "Reynline-Setup-1.65.0.exe",
+  "size": 26835198,
+  "sha256": "716d14d8a271b07a50fcac9f7fb6e7356e7142299aa5d1126b5d4e4dba38c77e"
  },
  "linux": {
-  "file": "Reynline-1.64.0-linux.tar.gz",
-  "size": 30195924,
-  "sha256": "5fd4b1bd177f295f20a3680fc914219bda79df49ea3d1f8b70b7b9fefbe4e2e7"
+  "file": "Reynline-1.65.0-linux.tar.gz",
+  "size": 30310281,
+  "sha256": "2ee31dd1b55ce3ee8950b1fdf121cec3bad0c10cdcf021b5d5f633b6801b395c"
  }
 }
