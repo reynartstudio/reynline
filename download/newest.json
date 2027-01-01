@@ -1,18 +1,19 @@
 {
- "version": "1.71.0",
+ "version": "1.72.0",
  "points": [
-  "The mark \"Pro\" shows what will come with Reynline Pro: games in 3D, games for Windows, Linux, browsers and Google Play, ads and shop, online scores, and phone and PC in step",
-  "Everybody keeps all of 2D, as many games as they like, saving, back-ups and Android apps",
-  "Until Pro is for sale, everything stays open to everybody"
+  "New in the library, and free: \"Everyday things\" with coins, gems, swords, potions, treasure chests, food, dice, flags and round buttons for menus",
+  "Eight new sounds and four new effects, such as dice and a fountain of coins",
+  "The library shows where everything comes from, and what you may do with it",
+  "Online saves now bring achievements along to other devices"
  ],
  "windows": {
-  "file": "Reynline-Setup-1.71.0.exe",
-  "size": 27720007,
-  "sha256": "6a43c43523215d68ced5b3c01f29d238f612432d824c48390d5c0554834be883"
+  "file": "Reynline-Setup-1.72.0.exe",
+  "size": 28086388,
+  "sha256": "b805c81322b9e3f8a8807b9018be8dc9d0ee95262aec6f22aa4464c89399c800"
  },
  "linux": {
-  "file": "Reynline-1.71.0-linux.tar.gz",
-  "size": 31342498,
-  "sha256": "0227d98c87f2835c4b17cb25b76cb7072c3d7f706fc8c683dd0cfd06ec634820"
+  "file": "Reynline-1.72.0-linux.tar.gz",
+  "size": 31742601,
+  "sha256": "1ce062c93e2e787fd5aeee6001cecc41822b564fb676b9c66393045fe1069a27"
  }
 }
